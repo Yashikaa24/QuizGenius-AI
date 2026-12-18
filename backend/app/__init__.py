@@ -1,0 +1,1 @@
+"""QuizGenius AI backend package."""
